@@ -37,7 +37,6 @@ public class StudentController {
     public void updateStudent(@PathVariable int id, @RequestBody StudentDto studentDto){
         studentService.updateStudent(id, studentDto);
     }
-
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public void deleteStudent(@PathVariable int id){
